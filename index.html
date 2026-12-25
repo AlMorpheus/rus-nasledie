@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Русь. Наследие</title>
+<meta name="claude:search" content="Сюжетная 3D action-RPG от третьего лица о семье на Руси, 1238–1480 годы. Игрок ходит, скачет верхом, сражается мечом и щитом, гребёт, разговаривает и принимает решения, последствия которых видны через поколения. Кинематографичная историческая игра-демо с портретами героев, помянником и летописью.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud" class="off">
+  <div id="obj"><small></small><b></b></div>
+  <div id="bars"><div class="bar hp"><i></i></div><div class="bar st"><i></i></div></div>
+  <div id="horseb" class="bar"><i></i></div>
+  <div id="prompt"></div><div id="hint"></div>
+  <div id="mark"><i></i><span></span></div><div id="warns"></div><div id="ctext"></div>
+  <div id="prog"><span></span><div><i></i></div></div>
+</div>
+<div id="lb"><i></i><i></i></div>
+<div id="dlg"><img id="dp" alt=""><div id="dt"><b></b><p></p><em>Пробел — дальше</em></div></div>
+<div id="choice"><h3></h3><div></div></div>
+<div id="rhythm"><p></p><div class="opts"></div></div>
+<div id="toast"></div>
+<div id="fade"></div>
+<div id="card"><div class="art"></div><div class="txt"><small></small><h1></h1><p></p><em></em></div></div>
+<div id="book" class="ov"><div class="page l"></div><div class="page r"></div><button data-a="closebook">Закрыть</button></div>
+<div id="menu" class="ov"><div class="shade"></div>
+  <div class="logo"><h1>Русь</h1><h2>Наследие</h2><p>Как один разломленный хлеб связал людей на двести сорок лет</p></div>
+  <nav></nav>
+  <footer>Игровая демоверсия по книге «Русь. Наследие», второе издание. Клавиатура и мышь, лучше в наушниках.</footer>
+</div>
+<div id="pause" class="ov"><div class="box"></div></div>
+<div id="load"><div><h1>Русь</h1><h2>Наследие</h2><div class="ln"><i></i></div><p>Разводим огонь в печи…</p></div></div>
+<script src="lib/three.min.js"></script>
+<script src="js/assets.js"></script>
+<script src="js/data_world1.js"></script>
+<script src="js/data_world2.js"></script>
+<script src="js/data_char.js"></script>
+<script src="js/data_foliage.js"></script>
+<script src="js/data_trees.js"></script>
+<script src="js/data_mesh.js"></script>
+<script src="js/data_anim.js"></script>
+<script src="js/data_people1.js"></script>
+<script src="js/data_people2.js"></script>
+<script src="js/core.js"></script>
+<script src="js/gfx.js"></script>
+<script src="js/models.js"></script>
+<script src="js/actors.js"></script>
+<script src="js/physics.js"></script>
+<script src="js/cloth.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/story1.js"></script>
+<script src="js/story2.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
+<script>Main.boot();</script>
